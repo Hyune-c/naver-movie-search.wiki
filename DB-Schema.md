@@ -37,3 +37,35 @@ create table movie_search.http_log
 )
 comment 'HTTP 로그';
 ```
+
+```sql
+create table movie_search.movie
+(
+	id bigint auto_increment
+		primary key,
+	title varchar(255) not null comment '제목',
+	sub_title varchar(255) null comment '영문 제목',
+	image_url varchar(255) null comment '사진 URL',
+	link_url varchar(255) null comment '링크 URL',
+	publish_year varchar(255) null comment '개봉연도',
+	directors varchar(255) null comment '감독',
+	actors varchar(255) null comment '배우',
+	created_at timestamp not null comment '생성 일시',
+	updated_at timestamp not null comment '수정 일시',
+	deleted tinyint(1) not null comment '삭제 여부',
+	constraint movie_title_uindex
+		unique (title)
+)
+comment '영화';
+```
+
+```sql
+create table movie_search.movie_genre
+(
+	id bigint auto_increment
+		primary key,
+	genre varchar(255) null comment '장르',
+	movie_id bigint null comment '영화 ID'
+)
+comment '영화 장르';
+```

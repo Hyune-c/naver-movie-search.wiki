@@ -69,3 +69,18 @@ create table movie_search.movie_genre
 )
 comment '영화 장르';
 ```
+
+```sql
+create table movie_search.movie_rating
+(
+	id bigint auto_increment
+		primary key,
+	created_at datetime not null,
+	deleted tinyint(1) not null,
+	score int not null comment '평점',
+	updated_at datetime not null,
+	movie_id bigint null,
+	user_id bigint null
+)
+comment '영화 평점';
+```

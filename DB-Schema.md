@@ -79,8 +79,8 @@ create table movie_search.movie_rating
 	deleted tinyint(1) not null,
 	score int not null comment '평점',
 	updated_at datetime not null,
-	movie_id bigint null,
-	user_id bigint null
+	movie_id bigint not null comment '영화 ID',
+	user_id bigint not null comment '회원 ID'
 )
 comment '영화 평점';
 ```

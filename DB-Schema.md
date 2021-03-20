@@ -1,8 +1,8 @@
-# 외부 스키마 
+# 외부 Schema 
 
 - movie_search
 
-# 개념 & 내부 스키마
+# 개념 & 내부 Schema
 
 ```sql
 create table movie_search.user

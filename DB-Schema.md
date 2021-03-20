@@ -39,24 +39,30 @@ comment 'HTTP 로그';
 ```
 
 ```sql
-create table movie_search.movie
+create table movie_search.movie_comment
 (
 	id bigint auto_increment
 		primary key,
-	title varchar(255) not null comment '제목',
-	sub_title varchar(255) null comment '영문 제목',
-	image_url varchar(255) null comment '사진 URL',
-	link_url varchar(255) null comment '링크 URL',
-	publish_year varchar(255) null comment '개봉연도',
-	directors varchar(255) null comment '감독',
-	actors varchar(255) null comment '배우',
-	created_at timestamp not null comment '생성 일시',
-	updated_at timestamp not null comment '수정 일시',
-	deleted tinyint(1) not null comment '삭제 여부',
-	constraint movie_title_uindex
-		unique (title)
+	content varchar(255) null comment '코멘트',
+	created_at datetime not null,
+	updated_at datetime not null,
+	movie_id bigint null,
+	user_id bigint null
 )
-comment '영화';
+comment '영화 코멘트';
+```
+
+```sql
+create table movie_search.movie_comment_deleted
+(
+	id bigint auto_increment
+		primary key,
+	content varchar(255) null comment '코멘트',
+	deleted_at datetime not null comment '삭제일시',
+	movie_id bigint null,
+	user_id bigint null
+)
+comment '삭제된 영화 코멘트';
 ```
 
 ```sql

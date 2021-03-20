@@ -1,3 +1,9 @@
+# 외부 스키마 
+
+- movie_search
+
+# 개념 & 내부 스키마
+
 ```sql
 create table movie_search.user
 (

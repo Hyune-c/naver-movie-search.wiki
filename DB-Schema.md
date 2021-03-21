@@ -39,7 +39,7 @@ create table movie_search.http_log
 	request_params text null comment 'Request Params',
 	request_body text not null comment 'Request Body',
 	response_body text not null comment 'Response Body',
-	created_at datetime not null comment '생성일시'
+	created_at datetime not null
 )
 comment 'HTTP 로그';
 ```

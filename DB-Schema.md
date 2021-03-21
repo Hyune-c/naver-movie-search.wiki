@@ -7,13 +7,13 @@
 ```sql
 create table movie_search.user
 (
-	id bigint auto_increment comment '회원 PK'
+	id bigint auto_increment
 		primary key,
 	login_id varchar(64) not null comment '로그인 ID',
 	password varchar(64) not null comment '비밀번호',
-	created_at datetime not null comment '가입일시',
-	updated_at datetime not null comment '수정일시',
-	deleted tinyint(1) not null comment '탈퇴여부'
+	created_at datetime not null,
+	updated_at datetime not null,
+	deleted tinyint(1) not null
 )
 comment '회원';
 ```

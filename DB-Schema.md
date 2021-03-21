@@ -1,3 +1,7 @@
+```
+mysql 을 기반으로 합니다.
+```
+
 # 외부 Schema 
 
 - movie_search
